@@ -12,6 +12,7 @@ Reference material for long-duration health in a 0.38 g environment: musculoskel
 ## Current notes
 
 - [Partial Gravity and Long-Duration Human Health](partial-gravity-human-health-evidence.md)
+- [Graded artificial gravity and skeletal preservation in male mice](graded-artificial-gravity-mouse-bone-response-2026.md)
 
 ## Suggested future note names
 
